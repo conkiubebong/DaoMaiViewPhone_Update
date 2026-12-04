@@ -1,10 +1,10 @@
 {
-  "build": 64,
+  "build": 65,
   "min_build": 0,
-  "notes": "Sua man lon: xoay ngang KHONG con to gap ~lan (tinh dung do dai canh dai); nut xoay hien thi DAO CHIEU 0->90->180->270. Tren nen 1.0.63 (may bo tich khong tu hien lai, adb server chet thi may mat han, het tre ~2s khi phong to + mo nhieu may).",
-  "sha256": "9e9f1b75ae4e05880b97e52c0a794351c281594414b7247d4b2ee19f8722db6b",
-  "sig": "hGKNLuA8hL2diGhf+p39CL6b/2JAjsJZ+hxE2FXl3EZihEQOnFAxzNvkTakkwYFW9QdbpDs09FU5gBn8GwIoCw==",
-  "size": 68486175,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update/releases/download/v1.0.64/DaoMaiView-1.0.64.zip",
-  "version": "1.0.64"
+  "notes": "Fix click dup/treo khi dieu khien man lon qua RustDesk. Fix popup Khoi dong lai khong hoat dong (treo 30s) - doi sang fire-and-forget + toast + timeout 20s. Fix nut kinh lup (phong to) o o nho rat kho bam mot lan - them grace period phan biet click/keo. Che do cua so rieng (-s): phone full-width, fn_panel hien overlay. Agent: ho tro nhieu nguoi xem video cung luc (multicast).",
+  "sha256": "e778dc50ef314a9bf9b63fd10c7e13e9f56f5d4cd2db32070ee16047a8951f21",
+  "sig": "TNvlQQ1AtffNYChX9Jl3EfzBK75pACr6sSIOX6ca+jlAil5LEJVVfqhShXcdfRnDbXS98wBzedT599G9BdOJBQ==",
+  "size": 64291969,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update/releases/download/v1.0.65/DaoMaiView-1.0.65.zip",
+  "version": "1.0.65"
 }
