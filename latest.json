@@ -1,10 +1,10 @@
 {
-  "build": 65,
+  "build": 67,
   "min_build": 0,
-  "notes": "Fix click dup/treo khi dieu khien man lon qua RustDesk. Fix popup Khoi dong lai khong hoat dong (treo 30s) - doi sang fire-and-forget + toast + timeout 20s. Fix nut kinh lup (phong to) o o nho rat kho bam mot lan - them grace period phan biet click/keo. Che do cua so rieng (-s): phone full-width, fn_panel hien overlay. Agent: ho tro nhieu nguoi xem video cung luc (multicast).",
-  "sha256": "e778dc50ef314a9bf9b63fd10c7e13e9f56f5d4cd2db32070ee16047a8951f21",
-  "sig": "TNvlQQ1AtffNYChX9Jl3EfzBK75pACr6sSIOX6ca+jlAil5LEJVVfqhShXcdfRnDbXS98wBzedT599G9BdOJBQ==",
-  "size": 64291969,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update/releases/download/v1.0.65/DaoMaiView-1.0.65.zip",
-  "version": "1.0.65"
+  "notes": "Sửa thao tác Chạy nền và Dừng khi cài APK. Hiển thị tiến độ và cho phép hủy các tác vụ hàng loạt. Cải thiện việc lên hình cho thiết bị mới và sửa lỗi cắt khung hình khi phóng to.",
+  "sha256": "70c80d61b5b0098668170f3ca6133e08568cc020853895aa461a427db2a7f280",
+  "sig": "FeSEjSrKZkiLbj1+ndBEqG/Pe/KKdsP0938d/wnnFM2wmzYTx2lqEwaZ/1cODFofiCiqG9dhrS+XkRwQZ8AtBQ==",
+  "size": 68391092,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update/releases/download/v1.0.67/DaoMaiView-1.0.67.zip",
+  "version": "1.0.67"
 }
