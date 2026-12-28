@@ -1,3 +1,6 @@
+> **Từ bản 1.0.74 ứng dụng chuyển sang bản viết bằng Tigr.** Bản mới tiếp theo được phát hành tại [DaoMaiViewPhone_Update_Tigr](https://github.com/conkiubebong/DaoMaiViewPhone_Update_Tigr/releases).
+> *From 1.0.74 the app moves to the Tigr edition; later releases are published there.*
+
 # Dao Mai View Phone
 
 **[Tiếng Việt](#tiếng-việt)** · **[English](#english)**
