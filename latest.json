@@ -1,10 +1,10 @@
 {
-  "build": 67,
+  "build": 74,
   "min_build": 0,
-  "notes": "Sửa thao tác Chạy nền và Dừng khi cài APK. Hiển thị tiến độ và cho phép hủy các tác vụ hàng loạt. Cải thiện việc lên hình cho thiết bị mới và sửa lỗi cắt khung hình khi phóng to.",
-  "sha256": "70c80d61b5b0098668170f3ca6133e08568cc020853895aa461a427db2a7f280",
-  "sig": "FeSEjSrKZkiLbj1+ndBEqG/Pe/KKdsP0938d/wnnFM2wmzYTx2lqEwaZ/1cODFofiCiqG9dhrS+XkRwQZ8AtBQ==",
-  "size": 68391092,
-  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update/releases/download/v1.0.67/DaoMaiView-1.0.67.zip",
-  "version": "1.0.67"
+  "notes": "Chuyển sang bản viết lại bằng Tigr. Tài khoản, mật khẩu, VIP và mã kích hoạt giữ nguyên. Từ lần sau app cập nhật từ kho mới. Có thêm Chat (kênh Thế giới và tin nhắn riêng).",
+  "sha256": "7a79553f2db2acc639a2f86f105235cfc23419155dafe9f6d008b6e8cd12f938",
+  "sig": "IvVvTE/+3K1Gna3AUKBwA1Mcp0/G+5vm9y90goaCEVzItBTO6eesII/K6xesN9rA/irFb6CCbpcIUwqDXbbhBA==",
+  "size": 14658288,
+  "url": "https://github.com/conkiubebong/DaoMaiViewPhone_Update/releases/download/v1.0.74/DaoMaiView-1.0.74.zip",
+  "version": "1.0.74"
 }
